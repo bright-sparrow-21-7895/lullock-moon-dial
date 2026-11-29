@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock: Moon-Dial — a bedtime puzzle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="dial" width="900" height="700" aria-label="A night-sky picture split into four concentric rings. Turn each ring until the picture settles."></canvas>
+  <p id="hint">turn the rings &middot; let the picture settle</p>
+  <p id="breath-word" hidden>breathe in</p>
+  <div id="turn-controls" aria-hidden="true">
+    <button id="turn-left" type="button" title="Turn the chosen ring one step left">&#8249;</button>
+    <button id="turn-right" type="button" title="Turn the chosen ring one step right">&#8250;</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
